@@ -94,6 +94,9 @@
               "keratin-conditioning-treatment",
               "hair-candy-shampoo"
             ],
+            "filter_pinned": false,
+            "filter_featured": false,
+            "filter_custom_tags": "",
             "star_rating": "all",
             "review_type": "photo_and_video",
             "max_reviews": 20,
@@ -115,7 +118,8 @@
             "transition_speed": 5,
             "carousel_style": "highlight",
             "header_text": "Real customer stories",
-            "show_average_rating": true
+            "show_average_rating": true,
+            "rating_display": "default"
           }
         },
         "judge_me_reviews_review_widget_AVXXXH": {
